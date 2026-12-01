@@ -2,9 +2,17 @@
 Network Manager For Linux Systems
 
 # Installing
+## With PyFi.desktop
 1. Download latest PyFi version from [Releases](https://github.com)
 2. Extract the zip
-3. Execute PyFi installer
-
-## Note:
-### PyFi also will attempt to update or reboot your drivers if your driver fails (has support for Wi-Fi adapters also)
+3. Double Click PyFi.desktop
+## With Terminal
+1. Download latest PyFi version from [Releases](https://github.com)
+2. Extract the zip
+3. Execute the installer from inside /pyfi/
+```bash
+chmod +x install.sh
+./install_pyfi.sh
+```
+### Note:
+PyFi also will attempt to update or reboot your drivers if your driver fails (has support for Wi-Fi adapters also)
