@@ -5,11 +5,11 @@ Network Manager For Linux Systems
 ## Requirements:
 - Python 3
 ## With PyFi.desktop
-1. Download latest PyFi version from [Releases](https://github.com)
+1. Download latest PyFi version from [Releases](./releases)
 2. Extract the zip
 3. Double Click PyFi.desktop
 ## With Terminal
-1. Download latest PyFi version from [Releases](https://github.com)
+1. Download latest PyFi version from [Releases](./releases)
 2. Extract the zip
 3. Execute the installer from inside /pyfi/
 ```bash
