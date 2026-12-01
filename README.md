@@ -6,3 +6,5 @@ Network Manager For Linux Systems
 2. Extract the zip
 3. Execute PyFi installer
 
+## Note:
+### PyFi also will attempt to update or reboot your drivers if your driver fails (has support for Wi-Fi adapters also)
