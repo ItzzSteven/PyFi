@@ -11,7 +11,7 @@ Network Manager For Linux Systems
 2. Extract the zip
 3. Execute the installer from inside /pyfi/
 ```bash
-chmod +x install.sh
+chmod +x install_pyfi.sh
 ./install_pyfi.sh
 ```
 ### Note:
